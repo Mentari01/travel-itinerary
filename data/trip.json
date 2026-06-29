@@ -1,0 +1,171 @@
+{
+  "tripInfo": {
+    "title": "東京小旅行",
+    "subtitle": "這是範例資料，確認格式 OK 後即可替換成真實行程",
+    "startDate": "2026-04-10",
+    "endDate": "2026-04-13",
+    "currency": "JPY"
+  },
+  "hotel": {
+    "name": "範例飯店：上野站前飯店",
+    "nameEn": "Sample Hotel Ueno",
+    "address": "東京都台東区上野1-2-3",
+    "checkIn": "2026-04-10",
+    "checkOut": "2026-04-13",
+    "googleMapsUrl": "https://maps.google.com/?q=上野站",
+    "officialWebsite": "https://example.com",
+    "description": "這裡放飯店介紹文字，例如房型特色、樓層景觀、近期裝修資訊等，之後直接替換成實際入住飯店的介紹即可。",
+    "advantages": [
+      "下樓就是 JR 上野站",
+      "附近 24 小時超商",
+      "巷口有人氣早餐店",
+      "步行 3 分鐘到地鐵站",
+      "電梯直達免拖行李爬樓梯"
+    ],
+    "image": "/images/placeholder-hotel.jpg",
+    "pricePerNight": 18000,
+    "currency": "JPY"
+  },
+  "days": [
+    {
+      "day": 1,
+      "date": "2026-04-10",
+      "title": "範例行程：淺草 ‧ 晴空塔",
+      "weather": {
+        "location": "東京",
+        "condition": "晴",
+        "high": 19,
+        "low": 11,
+        "icon": "sun"
+      },
+      "events": [
+        {
+          "id": "d1-1",
+          "time": "09:00",
+          "type": "attraction",
+          "name": "淺草寺（範例景點）",
+          "nameEn": "Sensoji Temple",
+          "image": "/images/placeholder-attraction.jpg",
+          "description": "這裡放景點介紹，例如歷史背景、必看亮點、拍照建議等。確認格式後再填入真實內容。",
+          "googleMapsUrl": "https://maps.google.com/?q=淺草寺",
+          "duration": "約 60 分鐘",
+          "transport": {
+            "methods": [
+              { "label": "地鐵", "detail": "銀座線 上野→淺草", "duration": "5 分鐘" },
+              { "label": "步行", "detail": "淺草站 1 號出口步行到雷門", "duration": "3 分鐘" }
+            ],
+            "transferNote": "銀座線月台在地下二樓，注意指標",
+            "totalDuration": "約 8 分鐘"
+          },
+          "notes": "雷門前拍照人多，建議早上人較少時前往",
+          "officialWebsite": "https://example.com/sensoji",
+          "reservationRequired": false,
+          "ticketPrice": "免費參觀",
+          "openingHours": "06:00 - 17:00",
+          "cost": { "amount": 0, "currency": "JPY", "category": "tickets" }
+        },
+        {
+          "id": "d1-2",
+          "time": "11:30",
+          "type": "restaurant",
+          "name": "範例午餐：仲見世通天丼店",
+          "image": "/images/placeholder-restaurant.jpg",
+          "description": "淺草必吃天丼老店，排隊是日常但翻桌快。",
+          "googleMapsUrl": "https://maps.google.com/?q=仲見世通天丼",
+          "duration": "約 50 分鐘",
+          "notes": "現金為主，建議提前準備零錢",
+          "googleRating": 4.5,
+          "recommendedDishes": ["特上天丼", "穴子天丼", "味噌湯"],
+          "estimatedBudget": "約 ¥1,500 / 人",
+          "openingHours": "11:00 - 20:00",
+          "cost": { "amount": 3000, "currency": "JPY", "category": "food" }
+        },
+        {
+          "id": "d1-3",
+          "time": "14:00",
+          "type": "attraction",
+          "name": "東京晴空塔（範例景點）",
+          "nameEn": "Tokyo Skytree",
+          "image": "/images/placeholder-attraction.jpg",
+          "description": "展望台可俯瞰東京全景，天氣好時可遠眺富士山。",
+          "googleMapsUrl": "https://maps.google.com/?q=東京晴空塔",
+          "duration": "約 90 分鐘",
+          "transport": {
+            "methods": [
+              { "label": "步行", "detail": "由淺草沿隅田川步行前往", "duration": "20 分鐘" },
+              { "label": "地鐵", "detail": "淺草→押上，東武晴空塔線", "duration": "3 分鐘" }
+            ],
+            "totalDuration": "約 20 分鐘（步行）或 3 分鐘（地鐵）"
+          },
+          "notes": "建議事先線上購票避免現場排隊",
+          "officialWebsite": "https://example.com/skytree",
+          "reservationRequired": true,
+          "ticketPrice": "¥2,100 起",
+          "openingHours": "10:00 - 21:00",
+          "cost": { "amount": 2100, "currency": "JPY", "category": "tickets" }
+        },
+        {
+          "id": "d1-4",
+          "time": "18:30",
+          "type": "restaurant",
+          "name": "範例晚餐：燒肉店",
+          "image": "/images/placeholder-restaurant.jpg",
+          "description": "晴空塔商場內人氣燒肉店，適合慶祝行程第一天。",
+          "googleMapsUrl": "https://maps.google.com/?q=晴空塔燒肉",
+          "duration": "約 90 分鐘",
+          "googleRating": 4.3,
+          "recommendedDishes": ["和牛拼盤", "鹽蔥牛舌", "石鍋拌飯"],
+          "estimatedBudget": "約 ¥3,500 / 人",
+          "openingHours": "17:00 - 23:00",
+          "cost": { "amount": 7000, "currency": "JPY", "category": "food" }
+        }
+      ],
+      "extraExpenses": [
+        { "label": "東京地鐵一日券", "category": "transport", "amount": 800, "currency": "JPY" },
+        { "label": "飯店住宿費（第一晚）", "category": "accommodation", "amount": 18000, "currency": "JPY" }
+      ],
+      "memo": "這裡放當天的備忘事項，例如要提早出門、記得帶轉接頭等。",
+      "tips": [
+        "晴空塔展望台建議傍晚前往，可同時看到日景與夜景",
+        "淺草仲見世通商店約 17:00 後陸續打烊"
+      ]
+    },
+    {
+      "day": 2,
+      "date": "2026-04-11",
+      "title": "範例行程：原宿 ‧ 澀谷",
+      "weather": {
+        "location": "東京",
+        "condition": "多雲",
+        "high": 17,
+        "low": 10,
+        "icon": "cloud"
+      },
+      "events": [
+        {
+          "id": "d2-1",
+          "time": "10:00",
+          "type": "shopping",
+          "name": "範例行程：竹下通購物",
+          "image": "/images/placeholder-attraction.jpg",
+          "description": "原宿年輕潮流文化聚集地，適合採買伴手禮與拍照。",
+          "googleMapsUrl": "https://maps.google.com/?q=竹下通",
+          "duration": "約 90 分鐘",
+          "notes": "週末人潮較多，建議平日前往",
+          "cost": { "amount": 5000, "currency": "JPY", "category": "shopping" }
+        }
+      ],
+      "extraExpenses": [
+        { "label": "飯店住宿費（第二晚）", "category": "accommodation", "amount": 18000, "currency": "JPY" }
+      ],
+      "memo": "範例備忘：確認晚上是否要約朋友吃飯。",
+      "tips": ["原宿到澀谷可直接步行，沿途也有很多小店值得逛"]
+    }
+  ],
+  "emergencyContacts": [
+    { "label": "警察", "number": "110" },
+    { "label": "救護車 / 消防", "number": "119" },
+    { "label": "駐日代表處急難救助", "number": "+81-3-3280-7917", "note": "24 小時急難救助專線" },
+    { "label": "飯店櫃台", "number": "+81-3-0000-0000" }
+  ]
+}

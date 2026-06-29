@@ -1,0 +1,74 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    /* 米白底色系 #F8F6F2 */
+    --background: 40 30% 96%;
+    --foreground: 222 24% 16%;
+
+    --card: 36 33% 98%;
+    --card-foreground: 222 24% 16%;
+
+    --muted: 40 20% 91%;
+    --muted-foreground: 222 12% 42%;
+
+    /* 深藍重點色 */
+    --primary: 221 46% 20%;
+    --primary-foreground: 40 25% 97%;
+
+    --accent: 210 38% 93%;
+    --accent-foreground: 221 46% 20%;
+
+    /* 金色點綴：評分 / 票價徽章 */
+    --gold: 39 44% 51%;
+    --gold-foreground: 0 0% 100%;
+
+    --destructive: 0 68% 50%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 36 20% 87%;
+
+    --radius: 1rem;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  html {
+    scroll-behavior: smooth;
+  }
+  body {
+    @apply bg-background text-foreground;
+    font-feature-settings: "rlig" 1, "calt" 1;
+  }
+  ::selection {
+    background-color: hsl(var(--primary) / 0.15);
+  }
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+  /* 隱藏橫向滑動的捲軸但仍可滑動 */
+  .scrollbar-hide::-webkit-scrollbar {
+    display: none;
+  }
+  .scrollbar-hide {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+}
+
+/* Timeline 連接線的漸層效果 */
+.timeline-line {
+  background: linear-gradient(
+    to bottom,
+    hsl(var(--primary) / 0.35),
+    hsl(var(--primary) / 0.12)
+  );
+}
